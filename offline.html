@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FanoTools — you're offline</title>
+<style>
+  :root{color-scheme:dark light}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;
+       font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0a0a0c;color:#f2f1ee;text-align:center}
+  @media (prefers-color-scheme:light){body{background:#f6f6f8;color:#151318}}
+  .box{max-width:340px}
+  img{height:56px;width:auto;margin-bottom:18px}
+  h1{font-size:22px;margin:0 0 10px}
+  p{color:#94939a;line-height:1.6;margin:0 0 22px}
+  button{background:#7c6cff;color:#fff;border:0;border-radius:10px;padding:11px 24px;font-size:15px;cursor:pointer}
+</style>
+</head>
+<body>
+  <div class="box">
+    <img src="/logo.png" alt="" onerror="this.remove()">
+    <h1>You're offline</h1>
+    <p>FanoTools needs an internet connection to run. Check your connection, then try again.</p>
+    <button onclick="location.reload()">Try again</button>
+  </div>
+</body>
+</html>
